@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+main {
+    width: 600px;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+    padding: 4rem;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 4rem;
+    margin-block-end: -2rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(30, 111, 58);
+    padding: 2.5rem;
+}
+
+.item-form {
+    display: grid;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+    align-items: center;
+}
+
+.checkbox-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+input,
+select,
+textarea {
+    border-radius: 5px;
+    border: 1px solid rgb(0 0 0  / 0.3)
+}
+
+select {
+    cursor: pointer;
+}
+
+input, select {
+    height: 25px;
+}
+
+textarea {
+    height: 80px;
+}
+
+label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    font-weight: 0;
+    color: rgb(246, 158, 44);
+}
+
+button {
+    background-color: #c01a4c;
+    color: white;
+    text-align: center;
+    padding: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #d54d76; /* Nova cor ao passar o cursor */
+}
+
+footer {
+  margin: 1rem auto 0;
+  width: 650px;
+  text-align: center;
+  font-size: 1em;
+  color: #777;
+  border-top: 1px solid #ccc;
+}

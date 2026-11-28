@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <link rel="stylesheet" href="estilos/rafting.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Rafting em Corredeiras</title>
+    <meta name="description" content="Somos especialista no serviço de Rafting em Corredeiras">
+    <meta name="author" content="Daniel Angolo">
+</head>
+
+<body>
+    <header>
+        <img src="./imagens/logo-wwr.png" alt="Rafting em Corredeiras - Página Inicial">
+        <nav>
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="passeios.html">Passeios</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <main class="pagina-contato">
+            <section>
+                <h2>Contato | Rafting em Corredeiras</h2>
+                <address>
+                    <p>Rua Central 321</p>
+                    <p>Natal - RN</p>
+                    <p>+55 (84) 91234-5678</p>
+                    <p>contato@contato.com</p>
+                </address>
+            </section>
+        </main>
+        <div class="container-contato">
+            <div class="lado-mapa">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d56581.59428011713!2d-35.2082632044586!3d-5.796452388955719!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1795894643448!5m2!1spt-BR!2sbr"
+                  width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+            <div class="lado-formulario">
+                <form>
+                    <div class="item-form">
+                        <label for="nome-usuario">Nome:</label>
+                        <input type="text" id="nome-usuario" name="nome-usuario" required>
+                    </div>
+
+                    <div class="item-form">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="item-form">
+                        <label class="radio-inline" for="consulta-geral">
+                            <input type="radio" id="consulta-geral" name="tipo_contato"
+                              value="consulta_geral"> Consulta Geral
+                        </label>
+                        <label class="radio-inline" for="pergunta-reserva">
+                            <input type="radio" id="pergunta-reserva" name="tipo_contato"
+                              value="pergunta_reserva"> Fazer Reserva
+                        </label>
+
+                        <label class="radio-inline" for="sugestao-site">
+                            <input type="radio" id="sugestao-site" name="tipo_contato"
+                              value="sugestao_site"> Sugestão
+                        </label>
+                    </div>
+                    <div class="item-form">
+                        <label for="feedback">Mensagem:</label>
+                        <textarea name="feedback" id="feedback" rows="3"></textarea>
+                    </div>
+
+
+                    <button type="submit">ENVIAR</button>
+                </form>
+            </div>
+        </div>
+
+        <section class="aventuras">
+            <h2>Estamos Aqui para Serví-lo</h2>
+            <div class="galeria-funcionarios">
+                <figure>
+                    <img src="./imagens/raft_empresa_funcionaria_juliana.png" alt="Juliana">
+                    <figcaption>Coordenadora de Expedições</figcaption>
+                </figure>
+                <figure>
+                    <img src="./imagens/raft_empresa_funcionario_marcos.png" alt="Marcos">
+                    <figcaption>Guia de Segurança</figcaption>
+                </figure>
+                <figure>
+                    <img src="./imagens/raft_empresa_funcionaria_ana.png" alt="Ana">
+                    <figcaption>Instrutora de Rafting</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 | Rafting em Corredeiras | Daniel Angolo</p>
+        <nav class="redes-sociais" aria-label="Redes sociais">
+            <a href="https://instagram.com" target="_blank">
+                <img src="../wwr/imagens/insta.png" alt="Instagram"></a>
+            <a href="https://facebook.com" target="_blank">
+                <img src="../wwr/imagens/face.png" alt="Facebook"></a>
+            <a href="https://tictoc.com" target="_blank">
+                <img src="../wwr/imagens/tictoc.png" alt="TicToc"></a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>

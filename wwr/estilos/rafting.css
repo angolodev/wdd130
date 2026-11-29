@@ -361,3 +361,25 @@ footer p {
     max-width: 240px;
     /* Evita que textos longos alarguem demais a coluna */
 }
+
+/* Estilos padrão para computador ficam aqui em cima */
+
+@media (max-width: 768px) {
+    /* Tudo que você colocar aqui dentro só vai funcionar no celular */
+
+    .container {
+        flex-direction: column;
+        /* Faz itens lado a lado ficarem um embaixo do outro */
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 24px;
+        /* Diminui o tamanho das fontes grandes */
+    }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}

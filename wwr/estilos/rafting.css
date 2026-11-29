@@ -23,8 +23,10 @@ body {
 header,
 main,
 footer {
-    width: 840px;
+    width: 100%;
+    max-width: 840px;
     margin: 0 auto;
+    padding: 0 16px;
 }
 
 header {
@@ -365,17 +367,66 @@ footer p {
 /* Estilos padrão para computador ficam aqui em cima */
 
 @media (max-width: 768px) {
-    /* Tudo que você colocar aqui dentro só vai funcionar no celular */
 
-    .container {
-        flex-direction: column;
-        /* Faz itens lado a lado ficarem um embaixo do outro */
-        width: 100%;
+    /* Menu e Logo um embaixo do outro */
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 16px;
     }
 
-    h1 {
-        font-size: 24px;
-        /* Diminui o tamanho das fontes grandes */
+    header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* Ajusta o título sobre a foto principal */
+    .hero h1 {
+        font-size: 1.3rem;
+        padding: 10px;
+        top: 10px;
+    }
+
+    /* História em 1 coluna */
+    .historia-grid,
+    .historia-conteudo {
+        grid-template-columns: 1fr;
+    }
+
+    .historia-conteudo img {
+        height: auto;
+    }
+
+    /* Galeria de aventuras em 2 colunas (em vez de 5 espremidas) */
+    .galeria-aventuras {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Mapa e formulário empilhados */
+    .container-contato {
+        flex-direction: column;
+    }
+
+    .lado-mapa iframe {
+        height: 300px;
+        /* Dá altura fixa pro mapa aparecer no celular */
+    }
+
+    /* Equipe mais próxima */
+    .galeria-funcionarios {
+        gap: 24px;
+    }
+
+    /* Rodapé empilhado */
+    footer {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        text-align: center;
+    }
+
+    .redes-sociais {
+        justify-content: center;
     }
 }
 

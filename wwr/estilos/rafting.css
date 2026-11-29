@@ -381,6 +381,12 @@ footer p {
         gap: 10px;
     }
 
+    header nav a {
+        display: inline-block;
+        padding: 8px 14px;
+        font-size: 0.9rem;
+    }
+
     /* Ajusta o título sobre a foto principal */
     .hero h1 {
         font-size: 1.3rem;

@@ -568,16 +568,48 @@ img {
     margin: 0 0 40px 0;
 }
 
-
+.inicial {
+    padding-top: 20px;
+}
 
 .index h1 {
     text-align: center;
     color: #055a05;
     font-weight: bold;
     padding: 8px 12px;
-    border: 1px solid #055a05;
+    
     
 }
+
+.container-passeio {
+    display: flex;
+    justify-content: center; /* Centraliza o botão perfeitamente */
+    grid-column: 1 / -1;
+    width: 100%;       /* Garante que o container ocupe toda a largura */
+    margin-top: 5px;  /* Dá um respiro entre as fotos e o botão */
+}
+
+.btn-passeios {
+    display: inline-block;
+    background-color: #d97706;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    border-color: #d97706;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-passeios:hover {
+    background-color: #1b4965;
+    border: 2px solid #1b4965;
+    
+    transform: translateY(-2px);
+}
+
 
 .rios {
     display: grid;
@@ -595,7 +627,7 @@ img {
 
 .rios img {
     width: 100%;
-    height: 350px; /* Define uma altura fixa igual para as duas fotos */
+    height: 250px; /* Define uma altura fixa igual para as duas fotos */
     object-fit: cover; /* Garante que as fotos preencham o espaço sem distorcer */
     display: block;
 }

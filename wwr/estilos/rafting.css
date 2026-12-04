@@ -568,3 +568,15 @@ img {
     margin: 0 0 40px 0;
 }
 
+.index h1 {
+    text-align: center;
+    color: #055a05;
+    font-weight: bold;
+    padding: 8px 12px;
+    border: 1px solid #055a05;
+    
+}
+
+.index section img {
+    
+}
